@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fitness InTension | Functional Strength, Post-Rehab &amp; Longevity Training</title>
+<title>Intension Fitness | Functional Strength, Post-Rehab &amp; Longevity Training</title>
 <meta name="description" content="Functional strength, post-rehab and longevity training in the SF Bay Area.">
 <script>window.__resources={"https://unpkg.com/react@18.3.1/umd/react.production.min.js":"vendor/react.production.min.js","https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js":"vendor/react-dom.production.min.js","https://unpkg.com/@babel/standalone@7.29.0/babel.min.js":"vendor/babel.min.js"};</script>
 <script src="./support.js"></script>
@@ -33,17 +33,30 @@
   @media (max-width:820px){ .hide-sm{display:none!important;} .hero-grid{grid-template-columns:1fr!important;} .hero-graphic{order:-1;max-width:240px;margin:0 auto;} .img-band{grid-template-columns:1fr!important;} .story-intro{grid-template-columns:1fr!important;align-items:start!important;} .story-body{grid-template-columns:1fr!important;} .story-body [style*="sticky"]{position:static!important;max-width:360px;}
     .story-hero{min-height:0!important;display:flex;flex-direction:column;gap:28px;}
     .story-hero .sh-kicker,.story-hero .sh-photo,.story-hero .sh-title{position:static!important;width:auto!important;}
-    .story-hero .sh-photo{max-width:300px;order:2;}
+    .story-hero .sh-photo{order:2;}
     .story-hero .sh-title{order:3;font-size:clamp(52px,15vw,92px)!important;}
     .story-hero .sh-kicker{order:1;}
+    .story-hero .sh-lines,.story-hero .sh-mark{display:none!important;}
+    .story-hero .sh-photo{max-width:none!important;width:calc(100% - 12px)!important;position:relative!important;}
+    .story-hero .sh-frame{inset:12px -12px -12px 12px!important;border-radius:22px!important;}
+    .story-hero .sh-photo img{border-radius:22px!important;aspect-ratio:4/5!important;}
+    .story-hero .sh-title{margin-top:8px!important;}
+    .svc-row{grid-template-columns:28px minmax(0,1fr)!important;gap:10px 14px!important;align-items:start!important;padding:28px 0!important;}
+    .svc-row .svc-num{grid-column:1;grid-row:1;align-self:baseline!important;padding-top:4px;}
+    .svc-row .svc-title{grid-column:2;grid-row:1;}
+    .svc-row .svc-meta{grid-column:2;grid-row:2;white-space:normal!important;color:var(--accent)!important;}
+    .svc-row .svc-desc{grid-column:2;grid-row:3;margin-top:4px!important;}
+    .email-card{border-radius:22px!important;}
+    .logo{font-size:15px!important;}
   }
+  @media (max-width:380px){ .logo{font-size:13px!important;} .hdr-cta{padding:9px 14px!important;font-size:11px!important;letter-spacing:.03em!important;} header{gap:10px;} }
 </style>
 <script src="./image-slot.js"></script>
 </helmet>
 <div style="max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,72px);">
 
   <header style="position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:20px 0;background:color-mix(in srgb, var(--paper) 88%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);">
-    <a href="#top" style="font-weight:800;font-size:19px;letter-spacing:-.01em;">IN·TENSION</a>
+    <a href="#top" class="logo" style="font-weight:800;font-size:19px;letter-spacing:-.01em;white-space:nowrap;">INTENSION FITNESS</a>
     <nav class="hide-sm" style="display:flex;gap:34px;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;">
       <a href="#story">Story</a>
       <a href="#services">Services</a>
@@ -51,13 +64,13 @@
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a href="#contact" style="display:inline-flex;align-items:center;white-space:nowrap;flex:none;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:11px 20px;border:1px solid var(--ink);border-radius:999px;transition:.2s;" style-hover="background:var(--ink);color:var(--paper);">Book a consult</a>
+    <a href="#contact" class="hdr-cta" style="display:inline-flex;align-items:center;white-space:nowrap;flex:none;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:11px 20px;border:1px solid var(--ink);border-radius:999px;transition:.2s;" style-hover="background:var(--ink);color:var(--paper);">Book a consult</a>
   </header>
 
   <section id="top" class="hero-grid" style="padding:clamp(56px,11vw,128px) 0 clamp(56px,10vw,116px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,6vw,80px);align-items:center;">
     <div>
       <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2);margin-bottom:clamp(24px,5vw,44px);display:flex;gap:14px;flex-wrap:wrap;">
-        <span>Fitness InTension</span><span style="color:var(--accent);">/</span><span>Functional strength</span>
+        <span>Intension Fitness</span><span style="color:var(--accent);">/</span><span>Functional strength</span>
       </div>
       <h1 style="margin:0;font-weight:800;font-size:clamp(44px,7.4vw,92px);line-height:.96;letter-spacing:-.03em;max-width:12ch;text-wrap:balance;">
         Move with less fear, more freedom.
@@ -96,7 +109,7 @@
     
 
     <div class="story-hero" style="position:relative;min-height:clamp(440px,52vw,660px);">
-      <div style="position:absolute;top:50%;left:calc(50% - 50vw);width:100vw;height:clamp(360px,44vw,560px);transform:translateY(-50%);z-index:0;pointer-events:none;">
+      <div class="sh-lines" style="position:absolute;top:50%;left:calc(50% - 50vw);width:100vw;height:clamp(360px,44vw,560px);transform:translateY(-50%);z-index:0;pointer-events:none;">
         <svg viewBox="0 0 1440 480" preserveAspectRatio="none" width="100%" height="100%" style="display:block;">
           <g fill="none" stroke="var(--accent)" stroke-width="1" opacity=".28" vector-effect="non-scaling-stroke">
             <path d="M0,40 Q720,240 1440,40" vector-effect="non-scaling-stroke"></path>
@@ -113,9 +126,9 @@
       <div class="sh-kicker" style="position:absolute;top:0;left:0;z-index:3;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);">01 – MEET YOUR TRAINER</div>
 
       <div class="sh-photo" style="position:absolute;top:clamp(24px,4vw,56px);right:0;z-index:1;width:clamp(240px,32vw,420px);">
-        <div style="position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--accent);border-radius:26px;pointer-events:none;"></div>
+        <div class="sh-frame" style="position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--accent);border-radius:26px;pointer-events:none;"></div>
         <img src="uploads/DSCF0538.jpg" alt="Otis seated on the gym floor, smiling" style="position:relative;display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 62%;border-radius:26px;">
-        <svg viewBox="0 0 90 90" width="72" style="position:absolute;right:-16px;bottom:-16px;height:auto;overflow:visible;" aria-hidden="true">
+        <svg class="sh-mark" viewBox="0 0 90 90" width="72" style="position:absolute;right:-16px;bottom:-16px;height:auto;overflow:visible;" aria-hidden="true">
           <g fill="none" stroke="var(--accent)" stroke-width="1">
             <path d="M6,10 Q45,45 84,10"></path>
             <path d="M6,30 Q45,45 84,30"></path>
@@ -171,20 +184,20 @@
       <img src="uploads/DSCF0425.jpg" alt="Otis guiding a client through a stability-ball bridge" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:52% 60%;border-radius:26px;">
     </div>
 
-    <div style="display:grid;grid-template-columns:minmax(0,44px) minmax(0,1fr) minmax(0,1.4fr) minmax(0,auto);gap:clamp(16px,3vw,40px);align-items:baseline;padding:clamp(28px,4vw,44px) 0;border-bottom:1px solid var(--line);">
-        <span style="font-family: 'Space Mono',monospace; font-size: 12px; color: var(--accent); align-self: center">01</span><h3 style="margin: 0; font-weight: 700; font-size: clamp(21px,2.6vw,30px); letter-spacing: -.01em; align-self: center">Consultation</h3>
+    <div style="border-top:1px solid var(--line);">
+    <div class="svc-row" style="display:grid;grid-template-columns:minmax(0,44px) minmax(0,1fr) minmax(0,1.4fr) minmax(0,auto);gap:clamp(16px,3vw,40px);align-items:baseline;padding:clamp(28px,4vw,44px) 0;border-bottom:1px solid var(--line);">
+        <span class="svc-num" style="font-family: 'Space Mono',monospace; font-size: 12px; color: var(--accent); align-self: center">01</span><h3 class="svc-title" style="margin: 0; font-weight: 700; font-size: clamp(21px,2.6vw,30px); letter-spacing: -.01em; align-self: center">Consultation</h3>
         
-        <p style="margin: 0; font-size: 16px; line-height: 1.65; color: var(--ink-2); align-self: center">Where every relationship starts. We talk through your history, what’s bothering you, and what you want back. In person or over video — whichever suits you.</p>
-        <span style="font-family: 'Space Mono',monospace; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); white-space: nowrap; align-self: center">In person / video</span>
-      </div><div style="border-top:1px solid var(--line);">
-      
-      
-    <div style="display:grid;grid-template-columns:minmax(0,44px) minmax(0,1fr) minmax(0,1.4fr) minmax(0,auto);gap:clamp(16px,3vw,40px);align-items:baseline;padding:clamp(28px,4vw,44px) 0;border-bottom:1px solid var(--line);">
-        <span style="font-family: 'Space Mono',monospace; font-size: 12px; color: var(--accent); align-self: center">02</span>
+        <p class="svc-desc" style="margin: 0; font-size: 16px; line-height: 1.65; color: var(--ink-2); align-self: center">Where every relationship starts. We talk through your history, what’s bothering you, and what you want back. In person or over video — whichever suits you.</p>
+        <span class="svc-meta" style="font-family: 'Space Mono',monospace; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); white-space: nowrap; align-self: center">In person / video</span>
+      </div>
+    <div class="svc-row" style="display:grid;grid-template-columns:minmax(0,44px) minmax(0,1fr) minmax(0,1.4fr) minmax(0,auto);gap:clamp(16px,3vw,40px);align-items:baseline;padding:clamp(28px,4vw,44px) 0;border-bottom:1px solid var(--line);">
+        <span class="svc-num" style="font-family: 'Space Mono',monospace; font-size: 12px; color: var(--accent); align-self: center">02</span>
         
-        <h3 style="margin: 0; font-weight: 700; font-size: clamp(21px,2.6vw,30px); letter-spacing: -.01em; align-self: center">1:1 Personal Training</h3><p style="margin: 0; font-size: 16px; line-height: 1.65; color: var(--ink-2); align-self: center">One hour, in person, on a regular schedule. A program built around how your body actually moves — and why — not a template. For anyone who wants to move well for life.</p>
-        <span style="font-family: 'Space Mono',monospace; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); white-space: nowrap; align-self: center">60 min · In person</span>
-      </div></div>
+        <h3 class="svc-title" style="margin: 0; font-weight: 700; font-size: clamp(21px,2.6vw,30px); letter-spacing: -.01em; align-self: center">1:1 Personal Training</h3><p class="svc-desc" style="margin: 0; font-size: 16px; line-height: 1.65; color: var(--ink-2); align-self: center">One hour, in person, on a regular schedule. A program built around how your body actually moves — and why — not a template. For anyone who wants to move well for life.</p>
+        <span class="svc-meta" style="font-family: 'Space Mono',monospace; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--ink-2); white-space: nowrap; align-self: center">60 min · In person</span>
+      </div>
+    </div>
 
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:clamp(24px,4vw,48px);margin-top:clamp(56px,8vw,88px);">
       <div>
@@ -272,50 +285,29 @@
         <h2 style="margin:0 0 28px;font-weight:800;font-size:clamp(34px,5.6vw,66px);line-height:.98;letter-spacing:-.03em;text-wrap:balance;">Let’s start with a conversation.</h2>
         <p style="margin:0 0 clamp(36px,5vw,52px);font-size:clamp(16px,1.85vw,19px);line-height:1.7;color:var(--ink-2);max-width:46ch;">Tell me a little about what’s going on and what you’d like to get back to. The first consult is free, in person or over video.</p>
         <div style="display:flex;flex-direction:column;gap:18px;font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.04em;text-transform:uppercase;">
-          <a href="mailto:hello@fitnessintension.com">hello@fitnessintension.com</a>
-          <a href="https://instagram.com" target="_blank" rel="noopener">@fitnessintension</a>
           <span style="color:var(--ink-2);">SF BAY AREA, CA</span>
         </div>
       </div>
 
-      <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
-        <div style="border:1px solid var(--line);padding:clamp(32px,4vw,48px);display:flex;flex-direction:column;gap:14px;min-height:280px;justify-content:center;">
-          <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);">Message sent</div>
-          <p style="margin:0;font-size:clamp(20px,2.4vw,26px);line-height:1.3;letter-spacing:-.01em;">Thank you — I’ll be in touch soon to set up your consult.</p>
-        </div>
-      </sc-if>
-      <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
-        <form onSubmit="{{ onSubmit }}" style="display:flex;flex-direction:column;gap:22px;">
-          <label style="display:flex;flex-direction:column;gap:9px;">
-            <span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);">Name</span>
-            <input required="" name="name" type="text" style="background:transparent;border:none;border-bottom:1px solid var(--line);padding:10px 0;font-size:17px;color:var(--ink);outline:none;" style-focus="border-bottom-color:var(--accent);">
-          </label>
-          <label style="display:flex;flex-direction:column;gap:9px;">
-            <span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);">Email</span>
-            <input required="" name="email" type="email" style="background:transparent;border:none;border-bottom:1px solid var(--line);padding:10px 0;font-size:17px;color:var(--ink);outline:none;" style-focus="border-bottom-color:var(--accent);">
-          </label>
-          <label style="display:flex;flex-direction:column;gap:9px;">
-            <span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);">What’s going on?</span>
-            <textarea name="message" rows="4" style="background:transparent;border:none;border-bottom:1px solid var(--line);padding:10px 0;font-size:17px;color:var(--ink);outline:none;resize:vertical;" style-focus="border-bottom-color:var(--accent);"></textarea>
-          </label>
-          <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
-          <button type="submit" style="align-self:flex-start;margin-top:8px;font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:15px 32px;background:var(--ink);color:var(--paper);border:none;border-radius:999px;cursor:pointer;transition:.2s;" style-hover="background:var(--accent);">Send →</button>
-        </form>
-      </sc-if>
+      <div class="email-card" style="border:1px solid var(--line);border-radius:26px;padding:clamp(32px,4vw,48px);display:flex;flex-direction:column;gap:20px;">
+        <div style="font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);">Email me directly</div>
+        <p style="margin:0;font-size:clamp(20px,2.4vw,26px);line-height:1.3;letter-spacing:-.01em;">Send a quick note about your history and goals. I’ll reply to set up your free consult.</p>
+        <a href="mailto:trainingwithotis@gmail.com?subject=Free%20consult%20request&amp;body=Hi%20Otis%2C%0A%0AMy%20name%20is%3A%0AWhat%E2%80%99s%20going%20on%3A%0AWhat%20I%E2%80%99d%20like%20to%20get%20back%20to%3A%0AIn%20person%20or%20video%3A%0A" style="align-self:flex-start;display:inline-flex;align-items:center;gap:10px;margin-top:8px;font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:15px 32px;background:var(--ink);color:var(--paper);border-radius:999px;">Email Otis →</a>
+        <a href="mailto:trainingwithotis@gmail.com" style="font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.04em;color:var(--ink-2);word-break:break-all;">trainingwithotis@gmail.com</a>
+      </div>
     </div>
   </section>
 
   <footer style="border-top:1px solid var(--line);padding:36px 0;display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2);">
-    <span style="font-weight:700;color:var(--ink);">IN·TENSION</span>
+    <span style="font-weight:700;color:var(--ink);">INTENSION FITNESS</span>
     <span>Functional strength · Post‑rehab · Longevity</span>
-    <span>© 2026 Fitness InTension</span>
+    <span>© 2026 Intension Fitness</span>
   </footer>
 
 </div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;displayFont&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;Archivo&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;Archivo&quot;,&quot;Bricolage Grotesque&quot;,&quot;Anton&quot;],&quot;section&quot;:&quot;Type&quot;},&quot;accentColor&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#1F2AD1&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;options&quot;:[&quot;#1F2AD1&quot;,&quot;#B54A2A&quot;,&quot;#3A5A40&quot;,&quot;#0E6B5C&quot;,&quot;#7A3EA1&quot;,&quot;#C2410C&quot;,&quot;#1E3A5F&quot;,&quot;#191510&quot;],&quot;section&quot;:&quot;Color&quot;}}">
 class Component extends DCLogic {
-  state = { submitted: false };
   componentDidMount() { this.applyAccent(); }
   componentDidUpdate() { this.applyAccent(); }
   applyAccent() {
@@ -325,27 +317,6 @@ class Component extends DCLogic {
   }
   renderVals() {
     return {
-      submitted: this.state.submitted,
-      notSubmitted: !this.state.submitted,
-      onSubmit: (e) => {
-        e.preventDefault();
-        const form = e.currentTarget || e.target;
-        const data = Object.fromEntries(new FormData(form).entries());
-        if (data._honey) return;
-        const btn = form.querySelector('button[type="submit"]');
-        if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
-        fetch('https://formsubmit.co/ajax/trainingwithotis@gmail.com', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-          body: JSON.stringify({ name: data.name, email: data.email, message: data.message, _replyto: data.email, _subject: 'New consult request from ' + data.name, _template: 'table', _captcha: 'false' })
-        }).then((r) => r.json()).then((j) => {
-          if (j && (j.success === true || j.success === 'true')) this.setState({ submitted: true });
-          else throw new Error('send failed');
-        }).catch(() => {
-          if (btn) { btn.disabled = false; btn.textContent = 'Send →'; }
-          alert('Sorry, your message could not be sent. Please email trainingwithotis@gmail.com directly.');
-        });
-      },
     };
   }
 }
